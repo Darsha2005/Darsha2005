@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="280" viewBox="0 0 1000 280">
+    <style>
+      text { font-family: Arial, sans-serif; }
+      .title { fill:#e6edf3; font-size:23px; font-weight:bold; }
+      .body { fill:#e6edf3; font-size:16px; }
+      .muted { fill:#8b949e; font-size:13px; }
+      .square { rx:3; }
+    </style>
+    <rect width="1000" height="280" rx="15"
+      fill="#161b22" stroke="#30363d"/>
+    <text class="title" x="30" y="40">
+    featured projects</text>
+      <rect x="30" y="60" width="450" height="85"
+        rx="10" fill="#0d1117" stroke="#30363d"/>
+      <text class="body" x="48" y="92">
+        Seasonal Sales Analysis
+      </text>
+      <text class="muted" x="48" y="115">
+        Seasonal product sales and revenue prediction
+      </text>
+      <text fill="#39d353" x="48" y="134"
+        font-size="11">
+        COMING SOON
+      </text>
+      <rect x="510" y="60" width="450" height="85"
+        rx="10" fill="#0d1117" stroke="#30363d"/>
+      <text class="body" x="528" y="92">
+        Worship Lyrics Studio
+      </text>
+      <text class="muted" x="528" y="115">
+        Church media and worship presentation platform
+      </text>
+      <text fill="#39d353" x="528" y="134"
+        font-size="11">
+        VIEW REPOSITORY →
+      </text>
+      <rect x="30" y="165" width="450" height="85"
+        rx="10" fill="#0d1117" stroke="#30363d"/>
+      <text class="body" x="48" y="197">
+        Sangeetha AI Business Assistant
+      </text>
+      <text class="muted" x="48" y="220">
+        Business management and WhatsApp automation
+      </text>
+      <text fill="#39d353" x="48" y="239"
+        font-size="11">
+        COMING SOON
+      </text>
+      <rect x="510" y="165" width="450" height="85"
+        rx="10" fill="#0d1117" stroke="#30363d"/>
+      <text class="body" x="528" y="197">
+        Data Analytics Projects
+      </text>
+      <text class="muted" x="528" y="220">
+        Data exploration and visualization projects
+      </text>
+      <text fill="#39d353" x="528" y="239"
+        font-size="11">
+        COMING SOON
+      </text>
+  </svg>

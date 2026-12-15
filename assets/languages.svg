@@ -1,0 +1,524 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="180" viewBox="0 0 1000 180">
+    <style>
+      text { font-family: Arial, sans-serif; }
+      .title { fill:#e6edf3; font-size:23px; font-weight:bold; }
+      .body { fill:#e6edf3; font-size:16px; }
+      .muted { fill:#8b949e; font-size:13px; }
+      .square { rx:3; }
+    </style>
+    <rect width="1000" height="180" rx="15"
+      fill="#161b22" stroke="#30363d"/>
+    <text class="title" x="30" y="40">
+    language contribution grid</text><rect class="square" x="30" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="48" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.015s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="66" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.03s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="84" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.045s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="102" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.06s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="120" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.075s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="138" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.09s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="156" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.105s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="174" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.12s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="192" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.135s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="210" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.15s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="228" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.16499999999999998s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="246" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.18s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="264" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.195s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="282" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.21s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="300" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.22499999999999998s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="318" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.24s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="336" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.255s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="354" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.27s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="372" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.285s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="390" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.3s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="408" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.315s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="426" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.32999999999999996s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="444" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.345s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="462" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.36s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="480" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.375s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="498" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.39s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="516" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.40499999999999997s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="534" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.42s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="552" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.435s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="570" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.44999999999999996s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="588" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.46499999999999997s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="606" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.48s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="624" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.495s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="642" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.51s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="660" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.525s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="678" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.54s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="696" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.5549999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="714" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.57s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="732" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.585s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="750" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.6s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="768" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.615s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="786" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.63s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="804" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.645s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="822" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.6599999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="840" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.6749999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="858" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.69s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="876" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.705s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="894" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.72s" repeatCount="indefinite"/>
+  </rect><text class="muted" x="30" y="145">
+      HTML 49%
+    </text><rect class="square" x="912" y="65"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.735s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="30" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.75s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="48" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.765s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="66" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.78s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="84" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.7949999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="102" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.8099999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="120" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.825s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="138" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.84s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="156" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.855s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="174" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.87s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="192" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.885s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="210" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.8999999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="228" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.9149999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="246" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.9299999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="264" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.945s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="282" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.96s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="300" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.975s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="318" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="0.99s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="336" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.005s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="354" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.02s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="372" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.035s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="390" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.05s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="408" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.065s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="426" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.08s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="444" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.095s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="462" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.1099999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="480" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.125s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="498" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.14s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="516" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.155s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="534" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.17s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="552" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.185s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="570" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.2s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="588" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.2149999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="606" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.23s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="624" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.2449999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="642" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.26s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="660" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.275s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="678" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.29s" repeatCount="indefinite"/>
+  </rect><text class="muted" x="210" y="145">
+      JavaScript 38%
+    </text><rect class="square" x="696" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.305s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="714" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.3199999999999998s" repeatCount="indefinite"/>
+  </rect><text class="muted" x="390" y="145">
+      CSS 2%
+    </text><rect class="square" x="732" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.335s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="750" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.3499999999999999s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="768" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.365s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="786" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.38s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="804" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.395s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="822" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.41s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="840" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.425s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="858" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.44s" repeatCount="indefinite"/>
+  </rect><text class="muted" x="570" y="145">
+      TypeScript 8%
+    </text><rect class="square" x="876" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.4549999999999998s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="894" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.47s" repeatCount="indefinite"/>
+  </rect><rect class="square" x="912" y="87"
+    width="13" height="13" fill="#26a641">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0" dur="8s"
+      begin="1.4849999999999999s" repeatCount="indefinite"/>
+  </rect><text class="muted" x="750" y="145">
+      Python 3%
+    </text>
+  </svg>

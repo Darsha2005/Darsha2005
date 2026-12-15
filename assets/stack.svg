@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="255" viewBox="0 0 1000 255">
+    <style>
+      text { font-family: Arial, sans-serif; }
+      .title { fill:#e6edf3; font-size:23px; font-weight:bold; }
+      .body { fill:#e6edf3; font-size:16px; }
+      .muted { fill:#8b949e; font-size:13px; }
+      .square { rx:3; }
+    </style>
+    <rect width="1000" height="255" rx="15"
+      fill="#161b22" stroke="#30363d"/>
+    
+    <text class="title" x="30" y="40">
+    my tech stack</text>
+    
+      <rect x="30" y="65" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="45" y="90">
+        Python
+      </text>
+      <rect x="220" y="65" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="0.2s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="235" y="90">
+        Django
+      </text>
+      <rect x="410" y="65" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="425" y="90">
+        JavaScript
+      </text>
+      <rect x="600" y="65" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="0.6000000000000001s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="615" y="90">
+        HTML
+      </text>
+      <rect x="790" y="65" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="0.8s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="805" y="90">
+        CSS
+      </text>
+      <rect x="30" y="120" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="1s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="45" y="145">
+        Bootstrap
+      </text>
+      <rect x="220" y="120" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="1.2000000000000002s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="235" y="145">
+        SQL
+      </text>
+      <rect x="410" y="120" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="1.4000000000000001s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="425" y="145">
+        Chart.js
+      </text>
+      <rect x="600" y="120" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="615" y="145">
+        Git
+      </text>
+      <rect x="790" y="120" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="805" y="145">
+        GitHub
+      </text>
+      <rect x="30" y="175" width="170" height="38"
+        rx="7" fill="#0d1117" stroke="#26a641">
+        <animate attributeName="opacity"
+          values="0;1;1" dur="5s"
+          begin="2s" repeatCount="indefinite"/>
+      </rect>
+      <text class="body" x="45" y="200">
+        VS Code
+      </text>
+  
+  </svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="230" viewBox="0 0 1000 230">
+    <style>
+      text { font-family: Arial, sans-serif; }
+      .title { fill:#e6edf3; font-size:23px; font-weight:bold; }
+      .body { fill:#e6edf3; font-size:16px; }
+      .muted { fill:#8b949e; font-size:13px; }
+      .square { rx:3; }
+    </style>
+    <rect width="1000" height="230" rx="15"
+      fill="#161b22" stroke="#30363d"/>
+    <text class="title" x="30" y="40">
+    github statistics</text>
+      <rect x="45" y="65" width="65"
+        height="90" rx="5" fill="#26a641">
+        <animate attributeName="y"
+          from="155" to="65"
+          dur="1.5s" begin="0s"
+          fill="freeze"/>
+      </rect>
+      <text class="body" x="45" y="175">15</text>
+      <text class="muted" x="40" y="198">Repositories</text>
+      <rect x="235" y="147" width="65"
+        height="8" rx="5" fill="#26a641">
+        <animate attributeName="y"
+          from="155" to="147"
+          dur="1.5s" begin="0.2s"
+          fill="freeze"/>
+      </rect>
+      <text class="body" x="235" y="175">0</text>
+      <text class="muted" x="230" y="198">Stars</text>
+      <rect x="425" y="147" width="65"
+        height="8" rx="5" fill="#26a641">
+        <animate attributeName="y"
+          from="155" to="147"
+          dur="1.5s" begin="0.4s"
+          fill="freeze"/>
+      </rect>
+      <text class="body" x="425" y="175">0</text>
+      <text class="muted" x="420" y="198">Followers</text>
+      <rect x="615" y="147" width="65"
+        height="8" rx="5" fill="#26a641">
+        <animate attributeName="y"
+          from="155" to="147"
+          dur="1.5s" begin="0.6000000000000001s"
+          fill="freeze"/>
+      </rect>
+      <text class="body" x="615" y="175">0</text>
+      <text class="muted" x="610" y="198">Following</text>
+      <rect x="805" y="147" width="65"
+        height="8" rx="5" fill="#26a641">
+        <animate attributeName="y"
+          from="155" to="147"
+          dur="1.5s" begin="0.8s"
+          fill="freeze"/>
+      </rect>
+      <text class="body" x="805" y="175">0</text>
+      <text class="muted" x="800" y="198">Public gists</text>
+  </svg>

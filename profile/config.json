@@ -1,0 +1,61 @@
+
+{
+  "name": "Darshan S",
+  "username": "Darsha2005",
+  "title": "BCA Data Analytics Student",
+  "tagline": "Building ideas into digital experiences.",
+  "location": "Chennai, India",
+  "theme": "dark",
+  "avatar": "profile/avatar.jpg",
+
+  "about": [
+    "BCA graduate in Data Analytics",
+    "Interested in Full Stack Development",
+    "Exploring Python, Django and Data Analytics",
+    "Building practical projects and learning every day"
+  ],
+
+  "skills": [
+    "Python",
+    "Django",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Bootstrap",
+    "SQL",
+    "Chart.js",
+    "Git",
+    "GitHub",
+    "VS Code"
+  ],
+
+  "socials": {
+    "github": "https://github.com/Darsha2005",
+    "instagram": "https://www.instagram.com/_darshan_off?bqrl=MW93dTFuYnZwM25kbw%3D%3D&utm_source=qr",
+    "linkedin": "https://www.linkedin.com/in/darshan-s-681758393",
+    "email": "darshans2026@gmail.com"
+  },
+
+  "projects": [
+    {
+      "name": "Seasonal Sales Analysis",
+      "description": "Seasonal product sales and revenue prediction",
+      "repo": ""
+    },
+    {
+      "name": "Worship Lyrics Studio",
+      "description": "Church media and worship presentation platform",
+      "repo": "https://github.com/Darsha2005/Church-Lyrics-Generator"
+    },
+    {
+      "name": "Sangeetha AI Business Assistant",
+      "description": "Business management and WhatsApp automation",
+      "repo": ""
+    },
+    {
+      "name": "Data Analytics Projects",
+      "description": "Data exploration and visualization projects",
+      "repo": ""
+    }
+  ]
+}

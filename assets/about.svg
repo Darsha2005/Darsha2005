@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="1000" height="228" viewBox="0 0 1000 228">
+    <style>
+      text { font-family: Arial, sans-serif; }
+      .title { fill:#e6edf3; font-size:23px; font-weight:bold; }
+      .body { fill:#e6edf3; font-size:16px; }
+      .muted { fill:#8b949e; font-size:13px; }
+      .square { rx:3; }
+    </style>
+    <rect width="1000" height="228" rx="15"
+      fill="#161b22" stroke="#30363d"/>
+    
+    <text class="title" x="30" y="40">
+    git log --about-me</text>
+    
+    <path d="M55 65 V213"
+      stroke="#26a641" stroke-width="3"
+      stroke-dasharray="5 5"/>
+      <circle cx="55" cy="73" r="6"
+        fill="#39d353"/>
+      <text class="body" x="80" y="78">
+        BCA graduate in Data Analytics
+      </text>
+      <circle cx="55" cy="110" r="6"
+        fill="#39d353"/>
+      <text class="body" x="80" y="115">
+        Interested in Full Stack Development
+      </text>
+      <circle cx="55" cy="147" r="6"
+        fill="#39d353"/>
+      <text class="body" x="80" y="152">
+        Exploring Python, Django and Data Analytics
+      </text>
+      <circle cx="55" cy="184" r="6"
+        fill="#39d353"/>
+      <text class="body" x="80" y="189">
+        Building practical projects and learning every day
+      </text>
+  
+  </svg>
