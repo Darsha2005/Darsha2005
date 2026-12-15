@@ -200,7 +200,9 @@
     <animate attributeName="opacity"
       values="0;1;1;0;0" dur="8s"
       begin="0.5549999999999999s" repeatCount="indefinite"/>
-  </rect><rect class="square" x="714" y="65"
+  </rect><text class="muted" x="30" y="145">
+      JavaScript 38%
+    </text><rect class="square" x="714" y="65"
     width="13" height="13" fill="#26a641">
     <animate attributeName="opacity"
       values="0;1;1;0;0" dur="8s"
@@ -255,9 +257,7 @@
     <animate attributeName="opacity"
       values="0;1;1;0;0" dur="8s"
       begin="0.72s" repeatCount="indefinite"/>
-  </rect><text class="muted" x="30" y="145">
-      HTML 49%
-    </text><rect class="square" x="912" y="65"
+  </rect><rect class="square" x="912" y="65"
     width="13" height="13" fill="#26a641">
     <animate attributeName="opacity"
       values="0;1;1;0;0" dur="8s"
@@ -448,7 +448,7 @@
       values="0;1;1;0;0" dur="8s"
       begin="1.29s" repeatCount="indefinite"/>
   </rect><text class="muted" x="210" y="145">
-      JavaScript 38%
+      HTML 49%
     </text><rect class="square" x="696" y="87"
     width="13" height="13" fill="#26a641">
     <animate attributeName="opacity"
