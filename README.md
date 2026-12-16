@@ -1,61 +1,12 @@
-
 <div align="center">
-
-<img src="./assets/header.svg" width="100%" />
-
-<img src="./assets/avatar.svg" width="280" />
-
-### `Building ideas into digital experiences.`
-
-[![GitHub](https://img.shields.io/badge/GitHub-Darsha2005-181717?style=for-the-badge&logo=github)](https://github.com/Darsha2005)
-
-</div>
-
----
-
-## `01` — ABOUT ME
-
-<img src="./assets/about.svg" width="100%" />
-
-## `02` — TECH STACK
-
-<img src="./assets/stack.svg" width="100%" />
-
-## `03` — GITHUB STATISTICS
-
-<img src="./assets/stats.svg" width="100%" />
-
-## `04` — LANGUAGE MATRIX
-
-<img src="./assets/languages.svg" width="100%" />
-
-## `05` — CONTRIBUTION ACTIVITY
-
-<img src="./assets/calendar.svg" width="100%" />
-
-## `06` — FEATURED PROJECTS
-
-<img src="./assets/projects.svg" width="100%" />
-
-- [Worship Lyrics Studio](https://github.com/Darsha2005/Church-Lyrics-Generator)
-- [Explore All My Repositories](https://github.com/Darsha2005?tab=repositories)
-
-## `07` — CONNECT WITH ME
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Darsha2005)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="./assets/footer.svg" width="100%" />
-
-**Thanks for visiting my profile!**
-
-`git push origin main`
-
+<img src="profile/cards/header-dark.svg" width="100%" alt="DARSHAN, BCA Data Analytics Student | Python &amp; Django Developer, Chennai, India">
+<img src="profile/cards/about-dark.svg" width="100%" alt="Recent commits: building: Worship Lyrics Studio; learning: Data Analytics, Python &amp; Django; shipped: Seasonal Sales Analysis Project; started coding: 2024">
+<img src="profile/cards/stack-dark.svg" width="100%" alt="Stack: JavaScript, TypeScript, React, Node.js, HTML5, CSS3, Three.js, GSAP, Vite, Git, Python, Docker">
+<img src="profile/cards/stats-dark.svg" width="49%" alt="Last 12 months: 71 commits, 0 pull requests, 0 issues, 0 stars, 15 repos"><img src="profile/cards/languages-dark.svg" width="49%" alt="Languages: HTML 49%, JavaScript 38%, TypeScript 8%, Python 3%, CSS 2%">
+<img src="profile/cards/streak-dark.svg" width="100%" alt="Total 86 contributions. Current streak 1 days. Longest streak 3 days.">
+<img src="profile/cards/projects-heading-dark.svg" width="100%" alt="Projects">
+<a href="https://github.com/Darsha2005/Church-Lyrics-Generator"><img src="profile/cards/project-1-dark.svg" width="49%" alt="Worship Lyrics Studio: Church media management and Tamil worship lyrics presentation platform. (Python)"></a><a href="https://github.com/Darsha2005"><img src="profile/cards/project-2-dark.svg" width="49%" alt="Seasonal Sales Analysis: Seasonal product sales and revenue analytics with predictive insights. (Python)"></a>
+<a href="https://github.com/Darsha2005"><img src="profile/cards/project-3-dark.svg" width="49%" alt="GitHub Profile: My development projects and experiments. (JavaScript)"></a><a href="https://github.com/Darsha2005"><img src="profile/cards/project-4-dark.svg" width="49%" alt="Sangeetha AI Business Assistant: Beauty business enquiry and automation assistant. (Python)"></a>
+<a href="https://github.com/Darsha2005"><img src="profile/cards/link-1-dark.svg" width="23%" alt="github"></a>
+<img src="profile/cards/footer-dark.svg" width="100%" alt="git push origin main, everything up-to-date">
 </div>

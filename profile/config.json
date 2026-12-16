@@ -1,61 +1,125 @@
-
 {
-  "name": "Darshan S",
   "username": "Darsha2005",
-  "title": "BCA Data Analytics Student",
-  "tagline": "Building ideas into digital experiences.",
+  "shortName": "DARSHAN",
+  "role": "BCA Data Analytics Student | Python & Django Developer",
   "location": "Chennai, India",
-  "theme": "dark",
-  "avatar": "profile/avatar.jpg",
-
+  "photo": "profile/photo.JPG",
   "about": [
-    "BCA graduate in Data Analytics",
-    "Interested in Full Stack Development",
-    "Exploring Python, Django and Data Analytics",
-    "Building practical projects and learning every day"
-  ],
-
-  "skills": [
-    "Python",
-    "Django",
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "Bootstrap",
-    "SQL",
-    "Chart.js",
-    "Git",
-    "GitHub",
-    "VS Code"
-  ],
-
-  "socials": {
-    "github": "https://github.com/Darsha2005",
-    "instagram": "https://www.instagram.com/_darshan_off?bqrl=MW93dTFuYnZwM25kbw%3D%3D&utm_source=qr",
-    "linkedin": "https://www.linkedin.com/in/darshan-s-681758393",
-    "email": "darshans2026@gmail.com"
-  },
-
-  "projects": [
     {
-      "name": "Seasonal Sales Analysis",
-      "description": "Seasonal product sales and revenue prediction",
-      "repo": ""
+      "message": "building: Worship Lyrics Studio",
+      "date": "2026-12-16"
     },
     {
+      "message": "learning: Data Analytics, Python & Django",
+      "date": "2026-12-16"
+    },
+    {
+      "message": "shipped: Seasonal Sales Analysis Project",
+      "date": "2026-12-16"
+    },
+    {
+      "message": "started coding: 2024",
+      "date": "2024-01-01"
+    }
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css3"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
+      "name": "GSAP",
+      "icon": "greensock"
+    },
+    {
+      "name": "Vite",
+      "icon": "vite"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    }
+  ],
+  "projects": [
+    {
       "name": "Worship Lyrics Studio",
-      "description": "Church media and worship presentation platform",
-      "repo": "https://github.com/Darsha2005/Church-Lyrics-Generator"
+      "url": "https://github.com/Darsha2005/Church-Lyrics-Generator",
+      "description": "Church media management and Tamil worship lyrics presentation platform.",
+      "language": "Python",
+      "tags": [
+        "Django",
+        "Tamil",
+        "Automation"
+      ]
+    },
+    {
+      "name": "Seasonal Sales Analysis",
+      "url": "https://github.com/Darsha2005",
+      "description": "Seasonal product sales and revenue analytics with predictive insights.",
+      "language": "Python",
+      "tags": [
+        "Data Analytics",
+        "Django"
+      ]
+    },
+    {
+      "name": "GitHub Profile",
+      "url": "https://github.com/Darsha2005",
+      "description": "My development projects and experiments.",
+      "language": "JavaScript",
+      "tags": [
+        "GitHub",
+        "Development"
+      ]
     },
     {
       "name": "Sangeetha AI Business Assistant",
-      "description": "Business management and WhatsApp automation",
-      "repo": ""
-    },
+      "url": "https://github.com/Darsha2005",
+      "description": "Beauty business enquiry and automation assistant.",
+      "language": "Python",
+      "tags": [
+        "Django",
+        "Automation"
+      ]
+    }
+  ],
+  "links": [
     {
-      "name": "Data Analytics Projects",
-      "description": "Data exploration and visualization projects",
-      "repo": ""
+      "label": "github",
+      "url": "https://github.com/Darsha2005",
+      "icon": "github"
     }
   ]
 }

@@ -4,7 +4,10 @@
   "description": "<!-- **Darsha2005/Darsha2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
   },
   "repository": {
     "type": "git",
@@ -13,12 +16,15 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/Darsha2005/Darsha2005/issues"
   },
   "homepage": "https://github.com/Darsha2005/Darsha2005#readme",
   "dependencies": {
-    "sharp": "^0.35.6"
+    "sharp": "0.35.6",
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
   }
 }
